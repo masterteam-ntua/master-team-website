@@ -13,7 +13,7 @@ Join us as we kick off the new academic year for the NTUA Master's Program in Tr
 
 Event Details:
 
-Date: Monday, 24 September 2026
+Date: Thursday, 24 September 2026
 
 Time: 5:00 PM
 
